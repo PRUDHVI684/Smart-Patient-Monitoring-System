@@ -1,1 +1,49 @@
+# Project Documentation
 
+## Smart Patient Monitoring System
+
+### Project Overview
+An ARM7-based IoT patient monitoring system designed to monitor heart rate and blood oxygen saturation (SpO₂) using the LPC2148 microcontroller.
+
+### Project Objectives
+- Real-time heart rate and SpO₂ monitoring.
+- OLED display with RTC date and time.
+- Configurable threshold-based buzzer and LED alerts.
+- Remote patient monitoring using ThingSpeak.
+- Local threshold configuration using a 4×4 keypad.
+- Password-protected configuration with access lockout.
+- Non-volatile threshold storage using SPI EEPROM.
+- Continuous local monitoring during network failures.
+
+### Hardware Components
+
+| Component | Purpose |
+|---|---|
+| LPC2148 | ARM7 microcontroller |
+| MAX30102 | Heart rate and SpO₂ sensing |
+| SSD1306 | OLED display |
+| AT25LC512 | Non-volatile storage |
+| ESP-01S | Wi-Fi communication |
+| 4×4 Keypad | User configuration |
+| Buzzer and LED | Abnormal-condition alerts |
+| RTC | Date and time tracking |
+
+### Communication Protocols
+
+- **I2C:** MAX30102 and SSD1306 OLED.
+- **SPI:** EEPROM communication.
+- **UART:** ESP-01S communication.
+- **GPIO:** Keypad, buzzer and LED.
+- **External Interrupt:** Settings menu activation.
+
+### Software and Development Tools
+
+- Embedded C
+- Keil µVision4
+- Flash Magic
+- ThingSpeak IoT Platform
+- Register-level peripheral drivers
+
+### Documentation Contents
+
+This directory is intended to contain project specifications, system architecture, hardware pin configuration and implementation documentation.
