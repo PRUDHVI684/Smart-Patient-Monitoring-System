@@ -6,7 +6,7 @@ ARM7-based embedded IoT prototype designed for real-time heart rate and blood ox
 
 ![Smart Patient Monitoring System Block Diagram](Circuit/block_diagram.png)
 
-![Smart Patient Monitoring System Block Diagram](Circuit/Smart Patient Monitoring Circuit Diagram.png)
+![Smart Patient Monitoring System Block Diagram](Circuit/Smart_Patient_Monitoring_Circuit_Diagram.png)
 
 ## Project Overview
 
