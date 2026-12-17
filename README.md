@@ -6,6 +6,8 @@ ARM7-based embedded IoT prototype designed for real-time heart rate and blood ox
 
 ![Smart Patient Monitoring System Block Diagram](Circuit/block_diagram.png)
 
+![Smart Patient Monitoring System Block Diagram](Circuit/Smart Patient Monitoring Circuit Diagram.png)
+
 ## Project Overview
 
 The MAX30102 sensor acquires optical measurements for heart rate and SpO₂ estimation. The LPC2148 processes measurements and displays them with RTC date and time on an SSD1306 OLED. Configurable thresholds control LED and buzzer alerts. The ESP-01S provides ThingSpeak connectivity for remote monitoring and threshold configuration.
